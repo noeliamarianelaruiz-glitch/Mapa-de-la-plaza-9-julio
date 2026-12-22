@@ -29,7 +29,6 @@ function Navbar() {
       <div className={isOpen ? 'nav-panel abierto' : 'nav-panel'}>
         <ul className="nav-links">
           <li><NavLink to="/home" onClick={closeMenu}>Inicio</NavLink></li>
-          <li><NavLink to="/acercade" onClick={closeMenu}>La universidad</NavLink></li>
           <li><NavLink to="/contacto" onClick={closeMenu}>Contacto</NavLink></li>
         </ul>
         <Link className="navbar-cta" to="/contacto" onClick={closeMenu}>Contactanos <span aria-hidden="true">→</span></Link>
