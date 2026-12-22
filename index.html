@@ -2,29 +2,14 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#3735b6" />
-    <meta name="description" content="Mapa de la Plaza 9 de Julio, Salta." />
+    <meta name="description" content="Plaza 9 de Julio, Salta." />
     <title>Plaza 9 de Julio - Salta</title>
-    <style>
-      * { box-sizing: border-box; }
-      body { margin: 0; padding: 24px; background: #f8f8ff; color: #24234d; font-family: Arial, sans-serif; }
-      main { width: min(1120px, 100%); margin: 0 auto; }
-      h1 { margin: 0 0 18px; text-align: center; font-size: clamp(28px, 4vw, 40px); }
-      iframe { display: block; width: 100%; height: min(72vh, 720px); min-height: 360px; border: 0; border-radius: 16px; background: #fff; box-shadow: 0 12px 32px rgba(34, 33, 75, .12); }
-      @media (max-width: 600px) { body { padding: 16px; } iframe { min-height: 65vh; } }
-    </style>
   </head>
   <body>
-    <main>
-      <h1>Plaza 9 de Julio</h1>
-      <iframe
-        src="https://www.google.com/maps?q=Plaza%209%20de%20Julio%2C%20Salta%20Capital%2C%20Argentina&output=embed"
-        title="Mapa de la Plaza 9 de Julio, Salta"
-        allowfullscreen
-        loading="eager"
-        referrerpolicy="no-referrer-when-downgrade"
-      ></iframe>
-    </main>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

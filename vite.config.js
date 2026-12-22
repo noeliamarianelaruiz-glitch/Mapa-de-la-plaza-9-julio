@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: './',
+  base: '/Mapa-de-la-plaza-9-julio/',
   plugins: [react()],
 })
